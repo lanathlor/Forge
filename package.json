@@ -82,7 +82,7 @@
     "esbuild": "^0.19.12",
     "eslint": "^9.39.2",
     "eslint-config-next": "^15.5.11",
-    "happy-dom": "^20.4.0",
+    "happy-dom": "^20.8.9",
     "postcss": "^8.4.49",
     "prettier": "^3.4.2",
     "prettier-plugin-tailwindcss": "^0.6.9",
